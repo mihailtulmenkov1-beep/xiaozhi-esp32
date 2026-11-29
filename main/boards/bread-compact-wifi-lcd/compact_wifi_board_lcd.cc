@@ -1,5 +1,6 @@
 #include "wifi_board.h"
 #include "codecs/no_audio_codec.h"
+#include "display/lcd_display.h"
 #include "display/emote_display.h"
 #include "system_reset.h"
 #include "application.h"
@@ -63,7 +64,7 @@ class CompactWifiBoardLCD : public WifiBoard {
 private:
  
     Button boot_button_;
-    LcdDisplay* display_;
+    Display* display_;
 
     void InitializeSpi() {
         spi_bus_config_t buscfg = {};
